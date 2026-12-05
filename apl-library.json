@@ -1,0 +1,20 @@
+{
+  "name": "pyglm",
+  "package": "pyglm",
+  "version": "1.0.0",
+  "title": "مكتبة pyglm — مكتبة glm للغة APL للغة APL",
+  "description": "مكتبة glm للغة APL. كلمات عربية للغة APL تلف حزمة glm.",
+  "entry": "pyglm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyglm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyglm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyglm"
+}
